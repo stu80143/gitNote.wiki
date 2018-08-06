@@ -1,1 +1,1 @@
-Welcome to the gitNote wiki!
+隨手筆記
