@@ -20,9 +20,9 @@
 
 #### 使用方法
 
-詳細請[參閱] [1]
+詳細請[參閱]
 
-[1]:https://github.com/stu80143/gitNote/wiki/javascript-%E8%B7%A8%E5%9F%9F%E5%91%BC%E5%8F%ABapi
+[參閱]:https://github.com/stu80143/gitNote/wiki/javascript-%E8%B7%A8%E5%9F%9F%E5%91%BC%E5%8F%ABapi
 
 #### 另類使用
 
