@@ -155,7 +155,7 @@ function searchArea (){
     }
     // 查看資料有沒有包好
     // print("<pre>".print_r($temp,true)."</pre>");
-
+    searchShop($temp);
 }
 
 //用一樣的方法來取得各區下面的店舖資料
